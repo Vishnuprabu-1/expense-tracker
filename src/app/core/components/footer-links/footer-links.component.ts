@@ -11,9 +11,9 @@ import { MatIcon } from '@angular/material/icon';
 export class FooterLinksComponent {
   navigateToCorrectLink(type: 'linkedin' | 'github' | 'sourceCode'): void {
     const urls = {
-      linkedin: 'https://www.linkedin.com/in/erick-boyzo-258023a1/',
-      github: 'https://github.com/erickboyzo',
-      sourceCode: 'https://github.com/erickboyzo/expense-tracker',
+      linkedin: 'https://www.linkedin.com/in/vishnuprabu-v-a30202269',
+      github: 'https://github.com/dashboard',
+      sourceCode: 'https://github.com/Vishnuprabu-1/vishnuprabu.github.io',
     };
 
     window.open(urls[type], '_blank');
